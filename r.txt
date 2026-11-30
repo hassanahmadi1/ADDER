@@ -1,0 +1,4 @@
+telethon 
+python-telegram-bot
+jdatetime
+mysql-connector-python-rf

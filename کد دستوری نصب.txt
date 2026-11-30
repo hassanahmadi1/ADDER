@@ -1,0 +1,4 @@
+pip3 install -r r.txt
+
+chmod u+x job.sh
+./job.sh
